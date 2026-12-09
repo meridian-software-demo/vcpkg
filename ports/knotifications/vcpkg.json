@@ -1,6 +1,7 @@
 {
   "name": "knotifications",
   "version": "6.33.0",
+  "port-version": 1,
   "description": "Desktop notifications",
   "homepage": "https://invent.kde.org/frameworks/knotifications",
   "documentation": "https://api.kde.org/knotifications-index.html",
@@ -10,7 +11,7 @@
     "kconfig",
     {
       "name": "libcanberra",
-      "platform": "!(windows | uwp)"
+      "platform": "!windows & !uwp & !osx & !ios & !android"
     },
     {
       "name": "libsnoretoast",
